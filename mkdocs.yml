@@ -1,0 +1,10 @@
+site_name: Giovanni Russo
+
+nav:
+- Home: index.md
+- Research: research.md
+- Cv: cv.md
+- Teaching: teaching.md
+- Talks and conferences: talks-conferences.md
+- Editorial work: editorial-work.md
+

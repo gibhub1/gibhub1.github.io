@@ -35,7 +35,7 @@ Here are some people I have worked with.
 ## Publications
 
 1. G. Russo, _Topics in representation theory and Riemannian geometry_.
-Routledge and CRC Press, Taylor & Francis group.
+Routledge and CRC Press, Taylor & Francis Group.
 ISBN:[9781041376484](https://www.routledge.com/Topics-in-Representation-Theory-and-Riemannian-Geometry-Holonomy-Invariants-and-Special-Geometries/Russo/p/book/9781041376484). ArXiv:[2504.13689](https://arxiv.org/abs/2504.13689).
 
 2. G. Russo, A. Swann, _Nearly parallel G(2)-structures with torus symmetry_.
@@ -70,7 +70,7 @@ Ph.D. thesis, Aarhus University, Oct. 2019.
 
 ## Preprints
 
-* A. Gil-Garcia, G. Russo, _Left-invariant harmonic spinors on three-dimensional Lie groups_. [arxiv:2604.16681](https://arxiv.org/abs/2604.16681).
+* A. Gil-Garcia, G. Russo, _Left-invariant harmonic spinors on three-dimensional Lie groups_. [arxiv:2604.16681](https://arxiv.org/abs/2604.16681). Accepted for publication in Annali di Matematica Pura ed Applicata.
 
 * A. Fino, G. Grantcharov, G. Russo, _On the nu-invariant of two-step nilmanifolds with closed G(2)-structure_.
 [arxiv:2409.06870](https://arxiv.org/abs/2409.06870).

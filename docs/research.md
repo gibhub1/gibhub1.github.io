@@ -36,6 +36,7 @@ Here are some people I have worked with.
 
 1. G. Russo, _Topics in representation theory and Riemannian geometry_.
 Routledge and CRC Press, Taylor & Francis Group.
+DOI:[10.1201/9781042009015](https://www.taylorfrancis.com/books/mono/10.1201/9781042009015/topics-representation-theory-riemannian-geometry-giovanni-russo). 
 ISBN:[9781041376484](https://www.routledge.com/Topics-in-Representation-Theory-and-Riemannian-Geometry-Holonomy-Invariants-and-Special-Geometries/Russo/p/book/9781041376484). ArXiv:[2504.13689](https://arxiv.org/abs/2504.13689).
 
 2. G. Russo, A. Swann, _Nearly parallel G(2)-structures with torus symmetry_.

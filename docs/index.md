@@ -28,6 +28,6 @@ Welcome to my homepage! I am a postdoc working in the mathematics area at SISSA 
 
 ## News
 
-* Looks like I published a book! This is a set of lectures covering some topics in representation theory and Riemannian geometry. [Here](https://www.routledge.com/Topics-in-Representation-Theory-and-Riemannian-Geometry-Holonomy-Invariants-and-Special-Geometries/Russo/p/book/9781041376484) you can buy the book, and here is an arXiv link to an old preliminary version of it: [arxiv:2504.13689](https://arxiv.org/abs/2504.13689).
+* I have just published a book. This is a set of lectures covering some topics in representation theory and Riemannian geometry. [Here](https://www.routledge.com/Topics-in-Representation-Theory-and-Riemannian-Geometry-Holonomy-Invariants-and-Special-Geometries/Russo/p/book/9781041376484) you can buy the book, and here is an arXiv link to an old preliminary version of it: [arxiv:2504.13689](https://arxiv.org/abs/2504.13689).
 
 * I am a member of the [Association for Human Mathematics (AHM)](https://www.ahmath.org/). I was recently invited as a speaker to [The impact of AI on research: a reflection on education, research evaluation and publishing](https://www2.sissa.it/news/impact-ai-research-reflection-education-research-evaluation-and-publishing).

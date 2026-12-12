@@ -49,11 +49,12 @@
 
 * Nov. 2026, _An Introduction to the Mathematical Foundations of AI Safety_, SISSA, Trieste.
 * Sep. 2026, _1st Italy-China Mathematical Bilateral Meeting_, ICTP, Trieste.
+* Jun./Jul. 2026, _European School of Differential Geometry_, Università degli Studi dell'Aquila.
 * Jun. 2026, _IGAP Special Working Workshop: Geometric Constructions of Manifolds with Special Holonomy_, ICTP, Trieste.
 * May 2026, _International Conference on Complex and Differential Geometry_, ICTP, Trieste. 
 * Mar. 2026, _Algebraic aspects of Metric and Integral Geometry_, Bernoulli Center, EPFL, Lausanne.
-* Dec. 2025, _Riemannian Geometry and related topics_. Università degli Studi di Torino.
-* Jun. 2025, _Differential Geometry @ L'Aquila_. Università degli Studi dell'Aquila.
+* Dec. 2025, _Riemannian Geometry and related topics_, Università degli Studi di Torino.
+* Jun. 2025, _Differential Geometry @ L'Aquila_, Università degli Studi dell'Aquila.
 * May 2025, _New challenges across Analysis and Geometry_, SISSA, Trieste.
 * Feb. 2025, _MAM III: Quaternion-Kähler manifolds and the LeBrun-Salamon Conjecture_, Philipps-Universität Marburg.
 * Nov. 2024, _Workshop on Metric Algebraic Geometry_, KTH, Stockholm.

@@ -14,12 +14,6 @@ Somewhere in Venice, 2024. Credits to one of my creators.
 Welcome to my homepage! I am a postdoc working in the mathematics area at SISSA under the supervision of Prof. [Antonio Lerario](https://sites.google.com/view/lerario/home).
 
 * My [research group](https://sites.google.com/view/realalgebraicgeometry/home). 
-* [Here](https://sites.google.com/view/giovannirusso/home) is my old webpage.
-
----
-
-## Contact 
-
 * Affiliation: [SISSA - Scuola Internazionale Superiore di Studi Avanzati](https://www.sissa.it/).
 * Address: via Bonomea 265, 34136 (TS) Trieste, Italy.
 * E-mail: <girusso@sissa.it>.

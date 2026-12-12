@@ -70,7 +70,7 @@ Ph.D. thesis, Aarhus University, Oct. 2019.
 
 ## Preprints
 
-* A. Gil-Garcia, G. Russo, _Left-invariant harmonic spinors on three-dimensional Lie groups_. [arxiv:2604.16681](https://arxiv.org/abs/2604.16681). Accepted for publication in Annali di Matematica Pura ed Applicata.
+* A. Gil-Garcia, G. Russo, _Left-invariant harmonic spinors on three-dimensional Lie groups_. [arxiv:2604.16681](https://arxiv.org/abs/2604.16681). 
 
 * A. Fino, G. Grantcharov, G. Russo, _On the nu-invariant of two-step nilmanifolds with closed G(2)-structure_.
 [arxiv:2409.06870](https://arxiv.org/abs/2409.06870).

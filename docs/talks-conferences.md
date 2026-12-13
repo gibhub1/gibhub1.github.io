@@ -62,7 +62,7 @@
 * Sep. 2024, _2 Days on Geometric Structures and Function Theories_, Università degli Studi di Bari.
 * Dec. 2023, _Geometry Conference: 50 years of Nigel Hitchin's Mathematics_, University of Miami. 
 * Jun. 2023, _Real and Complex Manifolds: Topology, Geometry, and Holomorphic Dynamics_, Università degli Studi di Roma Tor Vergata.
-* May 2023, _Spinorial and Octonionic Aspects of G_2 and Spin(7) Geometry_, Juniper Hotel, Banff.
+* May 2023, _Spinorial and Octonionic Aspects of G(2) and Spin(7) Geometry_, Juniper Hotel, Banff.
 * May 2023, _Quantum Toric Geometry, Generalized Geometries and O-Minimality_, University of Miami.
 * Dec. 2022, _XMaths Workshop 2022_, Università degli Studi di Bari.
 * Jun. 2022, _Seminar Sophus Lie @ Nordfjordeid_, Sophus Lie Conference Center, Nordfjordeid.
